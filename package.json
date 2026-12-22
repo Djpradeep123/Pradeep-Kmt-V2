@@ -1,14 +1,13 @@
 {
-  "name": "levanter",
+  "name": "pradeep-kmt-v2",
   "version": "6.2.7",
-  "description": "Levanter — a powerful multi-session WhatsApp bot built on Baileys, with a plugin system, group moderation, media tools, and an API for sending and receiving messages via webhooks.",
+  "description": "Pradeep KMT V2 — WhatsApp bot based on Levanter, maintained by Pradeep KMT.",
   "keywords": [
     "whatsapp",
     "whatsapp-bot",
     "whatsapp-api",
     "whatsapp-automation",
     "baileys",
-    "levanter",
     "wa-bot",
     "chatbot",
     "bot",
@@ -20,16 +19,19 @@
     "sticker",
     "media-downloader",
     "nodejs",
-    "plugin"
+    "plugin",
+    "pradeep-kmt",
+    "pradeep-kmt-v2",
+    "levanter-based"
   ],
   "main": "index.js",
   "scripts": {
-    "start": "pm2 start . --attach --name levanter",
-    "docker": "pm2-runtime start . --name levanter",
-    "stop": "pm2 stop levanter",
+    "start": "pm2 start . --attach --name pradeep-kmt-v2",
+    "docker": "pm2-runtime start . --name pradeep-kmt-v2",
+    "stop": "pm2 stop pradeep-kmt-v2",
     "postinstall": "node -e \"try { require('sharp') } catch (e) { process.exit(1); }\" || yarn add --ignore-engines sharp@0.34.5"
   },
-  "author": "",
+  "author": "Pradeep KMT",
   "license": "MIT",
   "dependencies": {
     "audio-decode": "^2.2.2",
