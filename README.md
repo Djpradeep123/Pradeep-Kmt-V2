@@ -1,8 +1,6 @@
-# WhatsApp MD User Bot (Levanter)
+# Pradeep KMT V2 — WhatsApp Bot
 
-A powerful, feature-rich WhatsApp bot with multi-session support, plugin
-system, group moderation, media tools, and an optional **API** for
-sending and receiving messages programmatically.
+**Pradeep KMT V2**, maintained by **Pradeep KMT**, is a feature-rich WhatsApp bot based on the Levanter project. It includes multi-session support, a plugin system, group moderation, media tools, and an optional **API** for sending and receiving messages programmatically.
 
 ## Features
 
@@ -258,7 +256,7 @@ bash <(curl -fsSL http://bit.ly/43JqREw)
 4. **Clone & install:**
 
    ```sh
-   git clone https://github.com/lyfe00011/levanter botName
+   git clone https://github.com/Djpradeep123/Pradeep-Kmt-V2 botName
    cd botName
    yarn install
    ```
@@ -303,6 +301,15 @@ bash <(curl -fsSL http://bit.ly/43JqREw)
    ```
 
 ---
+
+## Project Maintainer
+
+- **Pradeep KMT** — owner and maintainer of this Pradeep KMT V2 repository.
+
+## Upstream Credits and License
+
+- This project is based on [Levanter](https://github.com/lyfe00011/levanter). The upstream project attribution and its existing credits are retained; this repository's changes do not claim authorship of the upstream code.
+- The upstream `package.json` declares the **MIT** license. The source ZIP supplied for this repository did not include a standalone `LICENSE` file, so the original license text should be added from the upstream project if available before redistribution.
 
 ## Credits
 
