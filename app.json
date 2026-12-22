@@ -1,7 +1,9 @@
 {
-  "name": "Levanter",
-  "description": "",
-  "keywords": ["noedjs"],
+  "name": "Pradeep KMT V2",
+  "description": "WhatsApp bot maintained by Pradeep KMT, based on the Levanter project.",
+  "keywords": [
+    "noedjs"
+  ],
   "success_url": "/",
   "stack": "container",
   "env": {
@@ -33,7 +35,7 @@
     "STICKER_PACKNAME": {
       "description": "sticker pack info",
       "required": false,
-      "value": "❤️,LyFE"
+      "value": "❤️,Pradeep KMT"
     },
     "HEROKU_APP_NAME": {
       "description": "Heroku app name, same as above entered.",
