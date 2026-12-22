@@ -3,7 +3,7 @@ const { DATABASE, VERSION } = require('./config')
 const { stopInstance } = require('./lib/pm2')
 
 const start = async () => {
-  logger.info(`levanter ${VERSION}`)
+  logger.info(`Pradeep KMT V2 ${VERSION} | Maintainer: Pradeep KMT`)
 
   try {
     await DATABASE.authenticate({ retry: { max: 3 } })
