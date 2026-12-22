@@ -35,7 +35,7 @@
     "STICKER_PACKNAME": {
       "description": "sticker pack info",
       "required": false,
-      "value": "❤️,Pradeep KMT"
+      "value": "\u2764\ufe0f,Pradeep KMT"
     },
     "HEROKU_APP_NAME": {
       "description": "Heroku app name, same as above entered.",

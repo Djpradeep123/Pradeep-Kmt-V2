@@ -304,12 +304,12 @@ bash <(curl -fsSL http://bit.ly/43JqREw)
 
 ## Project Maintainer
 
-- **Pradeep KMT** — owner and maintainer of this Pradeep KMT V2 repository.
+- **Pradeep KMT** — owner and maintainer of this repository.
 
-## Upstream Credits and License
+## Upstream Project and License
 
-- This project is based on [Levanter](https://github.com/lyfe00011/levanter). The upstream project attribution and its existing credits are retained; this repository's changes do not claim authorship of the upstream code.
-- The upstream `package.json` declares the **MIT** license. The source ZIP supplied for this repository did not include a standalone `LICENSE` file, so the original license text should be added from the upstream project if available before redistribution.
+- Based on [Levanter](https://github.com/lyfe00011/levanter). Original upstream credits are retained below.
+- The upstream package declares the MIT license. Preserve the upstream license text and notices when redistributing; the supplied archive did not contain a standalone `LICENSE` file.
 
 ## Credits
 
